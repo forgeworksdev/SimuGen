@@ -42,7 +42,7 @@ struct Parent {
   public:
     std::vector<Genotype> genotypes;
 
-    String name = "John Cena";
+    String name;
     
 
     Parent() {}
